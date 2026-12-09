@@ -1,0 +1,126 @@
+[
+  {
+    "stemHtml": "A 62-year-old man with hypertension and chronic kidney disease develops a persistent dry, hacking cough 3 weeks after starting a new antihypertensive medication. Accumulation of which mediator is directly responsible for this adverse effect?",
+    "stemHtmlAr": "رجل يبلغ من العمر 62 عاماً مصاب بارتفاع ضغط الدم ومرض الكلى المزمن يعاني من سعال جاف مستمر بعد 3 أسابيع من بدء دواء جديد لخفض الضغط. تراكم أي وسيط مسؤول مباشرة عن هذا الأثر الجانبي؟",
+    "topic": "Cardiovascular Pharmacology",
+    "difficulty": "Easy",
+    "marks": 1.0,
+    "options": [
+      { "id": "a", "text": "Bradykinin", "textAr": "براديكينين" },
+      { "id": "b", "text": "Angiotensin II", "textAr": "أنجيوتنسين 2" },
+      { "id": "c", "text": "Aldosterone", "textAr": "ألدوستيرون" },
+      { "id": "d", "text": "Histamine", "textAr": "هيستامين" }
+    ],
+    "correctOptionId": "a",
+    "explanation": "ACE inhibitors block angiotensin-converting enzyme, which also degrades bradykinin. Elevated bradykinin in the airways triggers dry cough and, rarely, angioedema.",
+    "explanationAr": "مثبطات الإنزيم المحول للأنجيوتنسين تمنع تكسير البراديكينين، مما يؤدي إلى تراكمه في الممرات الهوائية وحدوث السعال الجاف."
+  },
+  {
+    "stemHtml": "A patient receives an intravenous loading dose of a drug with a volume of distribution (Vd) of 40 L to achieve a target plasma concentration (Cp) of 5 mg/L. What is the required loading dose (in mg)?",
+    "stemHtmlAr": "تلقى مريض جرعة تحميل وريدية لدواء يبلغ حجم توزيعه (Vd) 40 لتراً للوصول إلى تركيز بلازما مستهدف (Cp) قدره 5 ملغ/لتر. ما هي جرعة التحميل المطلوبة (بالمليغرام)؟",
+    "topic": "Pharmacokinetics",
+    "difficulty": "Moderate",
+    "marks": 1.5,
+    "options": [
+      { "id": "a", "text": "8 mg", "textAr": "8 ملغ" },
+      { "id": "b", "text": "45 mg", "textAr": "45 ملغ" },
+      { "id": "c", "text": "200 mg", "textAr": "200 ملغ" },
+      { "id": "d", "text": "400 mg", "textAr": "400 ملغ" }
+    ],
+    "correctOptionId": "c",
+    "explanation": "For an IV drug (bioavailability F = 1), Loading Dose = Cp × Vd = 5 mg/L × 40 L = 200 mg.",
+    "explanationAr": "للدواء الوريدي (التوافر الحيوي = 1)، جرعة التحميل = التركيز المستهدف × حجم التوزيع = 5 × 40 = 200 ملغ."
+  },
+  {
+    "stemHtml": "Which antidote is the first-line treatment for an acute acetaminophen (paracetamol) overdose presenting within 8 hours of ingestion?",
+    "stemHtmlAr": "ما هو الترياق الخط الأول لعلاج الجرعة الزائدة الحادة من الباراسيتامول (الأسيتامينوفين) عند الحضور خلال 8 ساعات من التناول؟",
+    "topic": "Toxicology",
+    "difficulty": "Easy",
+    "marks": 1.0,
+    "options": [
+      { "id": "a", "text": "Flumazenil", "textAr": "فلومازينيل" },
+      { "id": "b", "text": "N-acetylcysteine (NAC)", "textAr": "إن-أسيتيل سيستئين" },
+      { "id": "c", "text": "Naloxone", "textAr": "نالوكسون" },
+      { "id": "d", "text": "Atropine", "textAr": "أتروبين" }
+    ],
+    "correctOptionId": "b",
+    "explanation": "N-acetylcysteine replenishes hepatic glutathione stores, allowing detoxification of the hepatotoxic metabolite NAPQI.",
+    "explanationAr": "يعمل إن-أسيتيل سيستئين على تجديد مخزون الجلوتاثيون الكبدي لإبطال سمية المستقلب السام للكبد NAPQI."
+  },
+  {
+    "stemHtml": "A 34-year-old woman is treated for a severe MRSA bloodstream infection and develops intense flushing and pruritus of her face, neck, and upper torso during the infusion. Which antibiotic and mechanism explain this reaction?",
+    "stemHtmlAr": "امرأة تبلغ من العمر 34 عاماً تُعالج من عدوى دم شديدة بالمكورات العنقودية المقاومة للميثيسيلين (MRSA) وأصيبت باحمرار وحكة شديدة في الوجه والرقبة وأعلى الصدر أثناء التسريب الوريدي. أي مضاد حيوي وآلية يفسران هذا التفاعل؟",
+    "topic": "Antimicrobials",
+    "difficulty": "Moderate",
+    "marks": 1.5,
+    "options": [
+      { "id": "a", "text": "Vancomycin — direct IgE-independent mast cell degranulation", "textAr": "فانكومايسين — تحرر مباشر للهيستامين من الخلايا البدينة دون IgE" },
+      { "id": "b", "text": "Linezolid — serotonin syndrome", "textAr": "لينيزوليد — متلازمة السيروتونين" },
+      { "id": "c", "text": "Daptomycin — Type I IgE-mediated anaphylaxis", "textAr": "دابتومايسين — حساسية مفرطة من النوع الأول عبر IgE" },
+      { "id": "d", "text": "Gentamicin — complement-mediated vasculitis", "textAr": "جنتاميسين — التهاب أوعية بوساطة المتممة" }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Rapid IV infusion of vancomycin causes direct, non-IgE-mediated mast cell histamine release ('vancomycin flushing syndrome'). Slowing the infusion rate prevents it.",
+    "explanationAr": "التسريب الوريدي السريع للفانكومايسين يسبب تحرراً مباشراً للهيستامين من الخلايا البدينة دون تدخل IgE، ويمكن الوقاية منه بإبطاء سرعة التسريب."
+  },
+  {
+    "stemHtml": "A drug follows first-order elimination kinetics with a half-life (t½) of 6 hours. Approximately how long will it take to reach steady-state plasma concentration (>94%) during a constant IV infusion?",
+    "stemHtmlAr": "يتبع دواء حركية الإطراح من الدرجة الأولى بعمر نصف (t½) يساوي 6 ساعات. كم من الوقت سيستغرق تقريباً للوصول إلى حالة الاستقرار في البلازما (>94%) أثناء التسريب الوريدي المستمر؟",
+    "topic": "Pharmacokinetics",
+    "difficulty": "Moderate",
+    "marks": 1.5,
+    "options": [
+      { "id": "a", "text": "6 hours", "textAr": "6 ساعات" },
+      { "id": "b", "text": "12 hours", "textAr": "12 ساعة" },
+      { "id": "c", "text": "24 to 30 hours", "textAr": "24 إلى 30 ساعة" },
+      { "id": "d", "text": "48 hours", "textAr": "48 ساعة" }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Steady state depends solely on half-life and is reached after 4 to 5 half-lives (4 × 6 = 24 hours; 5 × 6 = 30 hours).",
+    "explanationAr": "تعتمد حالة الاستقرار فقط على عمر النصف وتتحقق بعد 4 إلى 5 أعمار نصف (24 إلى 30 ساعة)."
+  },
+  {
+    "stemHtml": "Which diuretic acts on the Na+/K+/2Cl- cotransporter in the thick ascending limb of the loop of Henle and carries a risk of ototoxicity at high IV doses?",
+    "stemHtmlAr": "أي مدر للبول يعمل على الناقل المشترك Na+/K+/2Cl- في الطرف الصاعد السميك لعروة هنلي ويحمل خطر السمية الأذنية عند الجرعات الوريدية العالية؟",
+    "topic": "Renal Pharmacology",
+    "difficulty": "Easy",
+    "marks": 1.5,
+    "options": [
+      { "id": "a", "text": "Hydrochlorothiazide", "textAr": "هيدروكلوروثيازيد" },
+      { "id": "b", "text": "Furosemide", "textAr": "فوروسيميد" },
+      { "id": "c", "text": "Spironolactone", "textAr": "سبيرونولاكتون" },
+      { "id": "d", "text": "Acetazolamide", "textAr": "أسيتازولاميد" }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Loop diuretics like furosemide inhibit NKCC2 in the thick ascending limb and can cause reversible or permanent ototoxicity when given rapidly in high doses.",
+    "explanationAr": "مدرات العروة مثل الفوروسيميد تثبط الناقل NKCC2 في الطرف الصاعد السميك وقد تسبب سمية أذنية عند إعطائها بجرعات وريدية عالية."
+  },
+  {
+    "stemHtml": "True or False: Beta-1 selective blockers such as metoprolol maintain complete selectivity at very high doses and never trigger bronchospasm in severe asthma.",
+    "stemHtmlAr": "صح أم خطأ: تحافظ حاصرات بيتا-1 الانتقائية مثل الميتوبرولول على انتقائيتها الكاملة عند الجرعات العالية جداً ولا تسبب تشنجاً قصبياً أبداً في الربو الشديد.",
+    "topic": "Autonomic Pharmacology",
+    "difficulty": "Easy",
+    "marks": 1.0,
+    "options": [
+      { "id": "true", "text": "True", "textAr": "صح" },
+      { "id": "false", "text": "False", "textAr": "خطأ" }
+    ],
+    "correctOptionId": "false",
+    "explanation": "Beta-1 selectivity is dose-dependent and is lost at high concentrations, where beta-2 receptors in bronchial smooth muscle can also be blocked.",
+    "explanationAr": "انتقائية بيتا-1 تعتمد على الجرعة وتُفقد عند التراكيز العالية، حيث يمكن حصر مستقبلات بيتا-2 في القصبات الهوائية أيضاً."
+  },
+  {
+    "stemHtml": "True or False: Warfarin inhibits vitamin K epoxide reductase (VKORC1), thereby reducing the synthesis of clotting factors II, VII, IX, and X.",
+    "stemHtmlAr": "صح أم خطأ: يثبط الوارفارين إنزيم اختزال إيبوكسيد فيتامين ك (VKORC1)، مما يقلل من تصنيع عوامل التخثر 2 و 7 و 9 و 10.",
+    "topic": "Cardiovascular Pharmacology",
+    "difficulty": "Easy",
+    "marks": 1.0,
+    "options": [
+      { "id": "true", "text": "True", "textAr": "صح" },
+      { "id": "false", "text": "False", "textAr": "خطأ" }
+    ],
+    "correctOptionId": "true",
+    "explanation": "Warfarin blocks VKORC1, preventing gamma-carboxylation of vitamin K-dependent factors II, VII, IX, X, as well as Proteins C and S.",
+    "explanationAr": "يثبط الوارفارين إنزيم VKORC1 مما يمنع تفعيل عوامل التخثر المعتمدة على فيتامين ك (II, VII, IX, X) وبروتيني C و S."
+  }
+]
